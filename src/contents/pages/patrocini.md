@@ -199,4 +199,11 @@ blocks:
         **Rassegna "Musica e Energia nel Segno di Volta" 2026** 
 
         Data concessione: 12 nov 2026
+
+        \-
+      * #### *Comitato A.Ge.S.C. Provinciale di Verona e Provincia*
+
+        **9° Concorso “MARIA LUISA DAL CASTELLO”, Anno 2027 - Bicentenario di Alessandro Volta.** 
+
+        Data concessione: 30 nov 2026
 ---
