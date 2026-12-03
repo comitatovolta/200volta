@@ -180,7 +180,7 @@ blocks:
         Data concessione: 1 giu 2026
 
         \-
-      * #### ***Istituto Lombardo -** Accademia di Scienze e Lettere*
+      * #### **\*Istituto Lombardo -** Accademia di Scienze e Lettere*
 
         **Convegno "Giornate dell'Elettrochimica Italiana 2026", 14-18 settembre 2026**
 
@@ -189,9 +189,8 @@ blocks:
         \-
       * #### ***Fondazione Innovazione Digitale***
 
-        **Convegno Digital Innovation Forum “L’Europa del Fare Innovazione”, 14-16 ottobre 2026 -** Premio Volta
-
-        Data concessione: 31 ago 2026
+        ##### **Convegno Digital Innovation Forum “L’Europa del Fare Innovazione”, 14-16 ottobre 2026 -** Premio Volta
+      * Data concessione: 31 ago 2026
 
         \-
       * #### *Le Dimore del Quartetto*
@@ -203,7 +202,14 @@ blocks:
         \-
       * #### *Comitato A.Ge.S.C. Provinciale di Verona e Provincia*
 
-        **9° Concorso “MARIA LUISA DAL CASTELLO”, Anno 2027 - Bicentenario di Alessandro Volta.** 
+        **9° Concorso “MARIA LUISA DAL CASTELLO”, Anno 2027 - Bicentenario di Alessandro Volta** 
 
         Data concessione: 30 nov 2026
+
+        \-
+      * * #### *Prof. Alessandro De Angelis*
+
+          ##### Pubblicazione volume "Volta - Lo scienziato che ha illuminato il mondo" 
+
+          Data concessione: 3 dic 2026
 ---
