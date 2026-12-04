@@ -180,7 +180,7 @@ blocks:
         Data concessione: 1 giu 2026
 
         \-
-      * #### **\*Istituto Lombardo -** Accademia di Scienze e Lettere*
+      * #### ***Istituto Lombardo -** Accademia di Scienze e Lettere*
 
         **Convegno "Giornate dell'Elettrochimica Italiana 2026", 14-18 settembre 2026**
 
@@ -207,9 +207,9 @@ blocks:
         Data concessione: 30 nov 2026
 
         \-
-      * * #### *Prof. Alessandro De Angelis*
+      * #### *Prof. Alessandro De Angelis*
 
-          ##### Pubblicazione volume "Volta - Lo scienziato che ha illuminato il mondo" 
+        ###### Pubblicazione volume "Volta - Lo scienziato che ha illuminato il mondo"
 
-          Data concessione: 3 dic 2026
+        Data concessione: 3 dic 2026
 ---
