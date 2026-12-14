@@ -180,7 +180,7 @@ blocks:
         Data concessione: 1 giu 2026
 
         \-
-      * #### ***Istituto Lombardo -** Accademia di Scienze e Lettere*
+      * #### **\*Istituto Lombardo -** Accademia di Scienze e Lettere*
 
         **Convegno "Giornate dell'Elettrochimica Italiana 2026", 14-18 settembre 2026**
 
@@ -212,4 +212,12 @@ blocks:
         ###### Pubblicazione volume "Volta - Lo scienziato che ha illuminato il mondo"
 
         Data concessione: 3 dic 2026
+
+        \-
+
+        * #### *Erone ETS*
+
+          ###### There is a crack in everything, that’s how the light gets in
+
+          Data concessione: 10 dic 2026
 ---
